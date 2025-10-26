@@ -1,0 +1,68 @@
+{
+  "graphs": [
+    {
+      "id": 1,
+      "name": "Small Graph 1",
+      "nodes": ["A", "B", "C", "D", "E"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 3},
+        {"from": "A", "to": "C", "weight": 1},
+        {"from": "B", "to": "C", "weight": 4},
+        {"from": "B", "to": "D", "weight": 2},
+        {"from": "C", "to": "E", "weight": 5},
+        {"from": "D", "to": "E", "weight": 6}
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Medium Graph 1",
+      "nodes": ["A","B","C","D","E","F","G","H","I","J"],
+      "edges": [
+        {"from":"A","to":"B","weight":5},
+        {"from":"A","to":"C","weight":3},
+        {"from":"B","to":"D","weight":4},
+        {"from":"C","to":"D","weight":2},
+        {"from":"C","to":"E","weight":6},
+        {"from":"D","to":"F","weight":5},
+        {"from":"E","to":"F","weight":1},
+        {"from":"F","to":"G","weight":7},
+        {"from":"G","to":"H","weight":3},
+        {"from":"H","to":"I","weight":2},
+        {"from":"I","to":"J","weight":4},
+        {"from":"E","to":"I","weight":8},
+        {"from":"B","to":"H","weight":6}
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Large Graph 1",
+      "nodes": ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y"],
+      "edges": [
+        {"from":"A","to":"B","weight":2},
+        {"from":"A","to":"C","weight":3},
+        {"from":"B","to":"D","weight":4},
+        {"from":"C","to":"E","weight":5},
+        {"from":"D","to":"F","weight":6},
+        {"from":"E","to":"G","weight":2},
+        {"from":"F","to":"H","weight":3},
+        {"from":"G","to":"I","weight":7},
+        {"from":"H","to":"J","weight":5},
+        {"from":"I","to":"K","weight":3},
+        {"from":"J","to":"L","weight":4},
+        {"from":"K","to":"M","weight":6},
+        {"from":"L","to":"N","weight":8},
+        {"from":"M","to":"O","weight":2},
+        {"from":"N","to":"P","weight":4},
+        {"from":"O","to":"Q","weight":3},
+        {"from":"P","to":"R","weight":5},
+        {"from":"Q","to":"S","weight":6},
+        {"from":"R","to":"T","weight":7},
+        {"from":"S","to":"U","weight":4},
+        {"from":"T","to":"V","weight":3},
+        {"from":"U","to":"W","weight":5},
+        {"from":"V","to":"X","weight":2},
+        {"from":"W","to":"Y","weight":6}
+      ]
+    }
+  ]
+}
